@@ -1,0 +1,2 @@
+![ProfilePageWireFrame](https://user-images.githubusercontent.com/72574258/158276996-669cd401-622c-4e57-882a-6cd1f2e201fa.png)
+![HomePageWireFrame](https://user-images.githubusercontent.com/72574258/158277005-c4ff3b53-467a-45f7-81c9-27716990d61e.png)
