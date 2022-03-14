@@ -17,7 +17,7 @@
 | ------------- | ------------- | --------------- |
 | id            | serial      |  primary key, not null  |
 | image | text | nullable |
-| tweet | text | not null |
+| thoughts | text | not null |
 | user_id | integer | not null, foreign key references Users |
 | username | string(50)  | not null |
 | profile_pic | text | not null |
