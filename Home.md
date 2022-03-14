@@ -9,5 +9,7 @@ List of user stories explaining each feature and their respective acceptance cri
 
 ## Database Schema
 Schema of the PostgreSQL database.
+![Twitter Clone](https://user-images.githubusercontent.com/72574258/158274127-2bada030-5202-47a8-8dbb-f5d548df9754.png)
+
 
 
