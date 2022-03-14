@@ -4,7 +4,7 @@ This project will be a clone of Twitter!
 ## Feature List
 List of features needed for the Minimum Viable Product (MVP).
 
-## Wireframe
+## Wireframes
 Rough Idea of how application will be set up.
 
 ## User Stories and Acceptance Criteria
