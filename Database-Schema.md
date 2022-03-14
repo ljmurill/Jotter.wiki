@@ -51,5 +51,5 @@
 
 | name | data type | constraints |
 | ------------- | ------------- | --------------- |
-| followedId | integer | not null, foreign key references Users |
-| followerId | integer | not null, foreign key references Users |
+| followed_id | integer | not null, foreign key references Users |
+| follower_id | integer | not null, foreign key references Users |
