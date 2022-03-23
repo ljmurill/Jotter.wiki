@@ -17,10 +17,6 @@
 * Logged-in users can edit their own comments.
 * Logged-in users can delete their own comments.
 
-## 4. Likes
-* Logged-in users can create a like.
-* Logged-in users can remove a like.
-* All logged-in can see likes.
 
 ## 5. Follows
 * Logged-in users can follow other users.
