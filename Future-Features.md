@@ -19,3 +19,6 @@
 | user_id | integer | not null, foreign key references Users |
 | post_id | integer | not null, foreign key references Posts |
 | comment_id | integer | not null, foreign key references Comments |
+
+Future Database Schema
+![Twitter Clone](https://user-images.githubusercontent.com/72574258/158274127-2bada030-5202-47a8-8dbb-f5d548df9754.png)
